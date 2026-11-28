@@ -1,8 +1,6 @@
 <div align="center">
 
-### A T H E N A
-
-*The Silent Guardian*
+### M I N E R V A
 
 </div>
 
