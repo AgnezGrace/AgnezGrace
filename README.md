@@ -5,7 +5,7 @@
 </div>
 
 <div align="center">
-<img src="dragon-heart-ivory-animated.svg" alt="The Dragon's Heart" width="420">
+<img src="dragon-heart-crimson-animated.svg" alt="The Dragon's Heart" width="420">
 </div>
 
 <div align="center">
