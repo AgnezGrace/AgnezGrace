@@ -65,8 +65,10 @@
 
 <p>Eventually, evening arrives. Streetlights illuminate the pavement, windows become rectangles of artificial light, and the temperature of that forgotten cup of coffee settles into equilibrium with its surroundings. Somewhere, the wooden shelf has finally found its place.</p>
 
-<a href="https://www.instagram.com/evan.grld"><img src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram" width="32" height="32"></a>
+<p>— Evan Gerald —</p>
 
-<a href="https://www.instagram.com/evan.grld">@evan.grld</a>
+<p>
+<a href="https://www.instagram.com/evan.grld"><img src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram" width="20" height="20">&nbsp;@evan.grld</a>&nbsp;&nbsp;&nbsp;<a href="https://www.threads.net/@evan.grld"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/threads/white"><img src="https://cdn.simpleicons.org/threads/000000" alt="Threads" width="20" height="20"></picture>&nbsp;@evan.grld</a>
+</p>
 
 </div>
